@@ -1,28 +1,28 @@
 class Orbel < Formula
   desc "Create Orbel API projects and run their commands"
   homepage "https://github.com/orbelhq/cli"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/orbelhq/cli/releases/download/v0.1.0/orbel-macos-aarch64"
-      sha256 "ddb9732955064a3339869189edf7df501b04bd6992fdb38a12f890450e59d797"
+      url "https://github.com/orbelhq/cli/releases/download/v0.2.0/orbel-macos-aarch64"
+      sha256 "3d980b2da173eb88c37199904d115a6d686c158bf1580efb97e94a57a176a16a"
     end
     on_intel do
-      url "https://github.com/orbelhq/cli/releases/download/v0.1.0/orbel-macos-x86_64"
-      sha256 "7bd066f0d5a21de61a0025b454c69e67ff2dc325027d2360dd50b0d128707e0e"
+      url "https://github.com/orbelhq/cli/releases/download/v0.2.0/orbel-macos-x86_64"
+      sha256 "308706c4437c5a031c785dc243d04dc098251288eb524986b3f419945c1ecddb"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/orbelhq/cli/releases/download/v0.1.0/orbel-linux-aarch64"
-      sha256 "0686a26836b219aa5fb0516c88053a7116b20afde66abb9ce423a26f75be0049"
+      url "https://github.com/orbelhq/cli/releases/download/v0.2.0/orbel-linux-aarch64"
+      sha256 "b8b4f553afa02257ba3e6abb9c918e7adcf17975255d89fab4d4fc29733d663c"
     end
     on_intel do
-      url "https://github.com/orbelhq/cli/releases/download/v0.1.0/orbel-linux-x86_64"
-      sha256 "8433a14d2af5f2a1ca42f84575dbf90fecd3b596d3fca695bbc674fa0006d790"
+      url "https://github.com/orbelhq/cli/releases/download/v0.2.0/orbel-linux-x86_64"
+      sha256 "e596d2767cb63f5dd4a368fff195eb7398d74d1c397faefccda204fcb0103fc4"
     end
   end
 
