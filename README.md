@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-<p align="center"><strong>Production APIs, domain by domain.</strong></p>
+<p align="center"><strong>You write the rules. Your API keeps them.</strong></p>
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="License"></a>
