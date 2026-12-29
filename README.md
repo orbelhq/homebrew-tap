@@ -17,21 +17,19 @@ This is the [Homebrew](https://brew.sh) tap of [Orbel](https://orbelhq.com), for
 
 ## Installation
 
+The first official release of the command is not out yet. Once it is, one line installs it:
+
 ```bash
 brew install orbelhq/tap/orbel
 ```
 
-| Formula | What it installs |
-| --- | --- |
-| `orbel` | The [Orbel CLI](https://github.com/orbelhq/cli): creates Orbel projects, in PHP or Go, and runs their commands. |
-
-`brew upgrade orbel` installs the latest release.
+You then have [`orbel`](https://github.com/orbelhq/cli), the command that creates your projects and works with them, in
+PHP, Go, Rust, Node.js and Kotlin. `brew upgrade orbel` brings the latest release.
 
 ## Contributing
 
-Thank you for considering contributing to Orbel! Each release of a tool updates its formula here automatically, so do
-not edit a formula by hand: send the change to [orbelhq/cli](https://github.com/orbelhq/cli), whose
-`scripts/homebrew-formula.sh` writes it. Questions, bugs and ideas go to the [issues of
+Thank you for considering contributing to Orbel! The formula only installs a release of the command, so a change of the
+command itself goes to [orbelhq/cli](https://github.com/orbelhq/cli). Questions, bugs and ideas go to the [issues of
 php-framework](https://github.com/orbelhq/php-framework/issues), whatever the tool.
 
 ## Code of Conduct
