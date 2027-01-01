@@ -17,14 +17,14 @@ This is the [Homebrew](https://brew.sh) tap of [Orbel](https://orbelhq.com), for
 
 ## Installation
 
-The first official release of the command is not out yet. Once it is, one line installs it:
+One line installs the command, in its first beta. Try it, and do not use it in production yet:
 
 ```bash
 brew install orbelhq/tap/orbel
 ```
 
 You then have [`orbel`](https://github.com/orbelhq/cli), the command that creates your projects and works with them, in
-PHP, Go, Rust, Node.js and Kotlin. `brew upgrade orbel` brings the latest release.
+PHP today, and in Go, Rust, Node.js and Kotlin later. `brew upgrade orbel` brings the next release.
 
 ## Contributing
 
