@@ -17,7 +17,7 @@ This is the [Homebrew](https://brew.sh) tap of [Orbel](https://orbelhq.com), for
 
 ## Installation
 
-One line installs the command, in its first beta. Try it, and do not use it in production yet:
+One line installs the command, still in beta. Try it, and do not use it in production yet:
 
 ```bash
 brew install orbelhq/tap/orbel
